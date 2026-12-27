@@ -1,4 +1,4 @@
-<p align="center"><img src="cover.png" alt="Cover of Applied Motor Learning: A Guide for Practitioners, First Edition, by Ovande Furtado Jr., Ph.D." width="300"></p>
+<p align="center"><img src="cover.png" alt="Cover of Applied Motor Learning: A Guide for Practitioners, First Edition, by Ovande Furtado Jr., Ph.D." width="340"></p>
 
 # Applied Motor Learning: A Guide for Practitioners
 
@@ -7,10 +7,17 @@ First Edition · 2025
 
 A practitioner-focused guide to the principles and applications of motor learning for coaches, rehabilitation professionals, physical educators, and performance trainers. Built around real practitioner narratives, each chapter translates contemporary research into actionable instructional frameworks for the field.
 
-> **How to read it.** The full text is free for students enrolled in courses that use this book, through Canvas. Students open it from the link in their course's Canvas page.<br>
-> Instructors who would like to use the book can contact the author at [ovande.furtado@csun.edu](mailto:ovande.furtado@csun.edu).
+<p align="center"><i>In loving memory of my father, Ovande Furtado (1923–1983), who believed I could learn anything, and gave me the reason to try.</i></p>
 
-**On this page:** [Contents](#contents) · [Preface](#preface) · [How to cite](#how-to-cite)
+## For students
+
+> [!IMPORTANT]
+> **Taking a course that uses this book? The full book is free for you on Canvas.**<br>
+> You don't need to buy anything. Log in to Canvas, open your course, and select the book link there. It takes you straight into the complete book, with every chapter.
+
+Instructors who would like to use the book can contact the author at [ovande.furtado@csun.edu](mailto:ovande.furtado@csun.edu).
+
+**On this page:** [For students](#for-students) · [Contents](#contents) · [Companion resources](#companion-resources) · [Preface](#preface) · [About the author](#about-the-author) · [How to cite](#how-to-cite)
 
 ## Contents
 
@@ -240,6 +247,11 @@ Sixteen chapters in five units, plus two appendices. Open a chapter to see its m
 - **Appendix A** · Field Translation Cards
 - **Appendix B** · Put It to Work Cards
 
+## Companion resources
+
+- **Study app.** Flashcards, applied practice questions and case scenarios for each chapter, opened from the same Canvas link as the book.
+- **More on the way.** Further companion materials are being added chapter by chapter.
+
 ## Preface
 
 This book is written for practitioners.
@@ -304,11 +316,17 @@ What this book offers that the research literature and comprehensive textbooks d
 *Los Angeles, CA*  
 *2025*
 
+## About the author
+
+Ovande Furtado Jr., Ph.D., is a Professor of Kinesiology at California State University, Northridge. He earned a B.A. in Physical Education from the Federal University of Paraná in Curitiba, Brazil, and an M.S. and a Ph.D. in Motor Behavior from the University of Pittsburgh. He has taught motor behavior and statistics at the university level since 2007, first at Eastern Illinois University and, since 2013, in the Department of Kinesiology at CSUN. His research looks at how children develop fundamental movement skills, how those skills are assessed, and how artificial intelligence can make movement assessment more objective and more useful for teachers and coaches.
+
+Academic website: [drfurtado.github.io/site](https://drfurtado.github.io/site/)
+
 ## How to cite
 
 **APA**
 
-> Furtado, O., Jr. (2025). *Applied motor learning: A guide for practitioners* (1st ed.). https://github.com/drfurtado/applied-motor-learning
+> Furtado, O., Jr. (2025). *Applied motor learning: A guide for practitioners* (1st ed.). https://drfurtado.github.io/applied-motor-learning/
 
 **BibTeX**
 
@@ -319,7 +337,7 @@ What this book offers that the research literature and comprehensive textbooks d
   year      = {2025},
   edition   = {1},
   note      = {Online textbook},
-  url       = {https://github.com/drfurtado/applied-motor-learning}
+  url       = {https://drfurtado.github.io/applied-motor-learning/}
 }
 ```
 
