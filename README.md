@@ -3,7 +3,7 @@
 # Applied Motor Learning: A Guide for Practitioners
 
 **Ovande Furtado Jr., Ph.D.** · California State University, Northridge<br>
-First Edition · 2026
+First Edition · 2025
 
 A practitioner-focused guide to the principles and applications of motor learning for coaches, rehabilitation professionals, physical educators, and performance trainers. Built around real practitioner narratives, each chapter translates contemporary research into actionable instructional frameworks for the field.
 
@@ -302,21 +302,21 @@ What this book offers that the research literature and comprehensive textbooks d
 
 *Ovande Furtado Jr., Ph.D.*  
 *Los Angeles, CA*  
-*February 2026*
+*2025*
 
 ## How to cite
 
 **APA**
 
-> Furtado, O., Jr. (2026). *Applied motor learning: A guide for practitioners* (1st ed.). https://github.com/drfurtado/applied-motor-learning
+> Furtado, O., Jr. (2025). *Applied motor learning: A guide for practitioners* (1st ed.). https://github.com/drfurtado/applied-motor-learning
 
 **BibTeX**
 
 ```bibtex
-@book{furtado2026aml,
+@book{furtado2025aml,
   title     = {Applied Motor Learning: A Guide for Practitioners},
   author    = {Furtado, Jr., Ovande},
-  year      = {2026},
+  year      = {2025},
   edition   = {1},
   note      = {Online textbook},
   url       = {https://github.com/drfurtado/applied-motor-learning}
@@ -325,4 +325,4 @@ What this book offers that the research literature and comprehensive textbooks d
 
 ---
 
-© 2026 Ovande Furtado Jr. · All rights reserved. This repository holds only this description of the book; the book itself is not published here.
+© 2025 Ovande Furtado Jr. · All rights reserved. This repository holds only this description of the book; the book itself is not published here.
