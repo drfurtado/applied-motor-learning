@@ -75,15 +75,15 @@ footer{font:.85rem system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut
     <div class="desc"><p>A practitioner-focused guide to the principles and applications of motor learning for coaches, rehabilitation professionals, physical educators, and performance trainers. Built around real practitioner narratives, each chapter translates contemporary research into actionable instructional frameworks for the field.</p></div>
   </div>
 </header>
-<p class="dedication">In loving memory of my father, Ovande Furtado (1923–1983), who believed I could learn anything, and gave me the reason to try.</p>
+<p class="dedication">In loving memory of my father, Ovande Furtado (1925–1983), who believed I could learn anything, and gave me the reason to try.</p>
 
 <section class="students" id="students" aria-labelledby="students-h">
   <p class="kicker">For students</p>
   <h2 id="students-h">Taking a course that uses this book? The full book is free for you on Canvas.</h2>
   <p>You don't need to buy anything. Log in to Canvas, open your course, and select the book link there. It takes you straight into the complete book, with every chapter.</p>
 </section>
-<p class="instructors">Instructors who would like to use the book can contact the author at
-<a href="mailto:ovande.furtado@csun.edu">ovande.furtado@csun.edu</a>.</p>
+<p class="instructors" id="instructors">Instructors who would like to use the book can
+<a href="#instructors" class="mail" data-m="dWRlLm51c2NAb2RhdHJ1Zi5lZG5hdm8=">email the author</a>.</p>
 
 <nav class="jump" aria-label="On this page">
   <a href="#students">For students</a><a href="#contents">Contents</a><a href="#resources">Resources</a><a href="#preface">Preface</a><a href="#author">About the author</a><a href="#cite">How to cite</a>
@@ -207,6 +207,15 @@ document.querySelectorAll('.copy').forEach(function (b) {
     navigator.clipboard.writeText(t).then(function () {
       b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500);
     });
+  });
+});
+</script>
+<script>
+document.querySelectorAll('a.mail').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    e.preventDefault();
+    var m = atob(a.dataset.m).split('').reverse().join('');
+    window.location.href = 'mai' + 'lto:' + m;
   });
 });
 </script>

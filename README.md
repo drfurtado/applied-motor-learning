@@ -7,7 +7,7 @@ First Edition · 2025
 
 A practitioner-focused guide to the principles and applications of motor learning for coaches, rehabilitation professionals, physical educators, and performance trainers. Built around real practitioner narratives, each chapter translates contemporary research into actionable instructional frameworks for the field.
 
-<p align="center"><i>In loving memory of my father, Ovande Furtado (1923–1983), who believed I could learn anything, and gave me the reason to try.</i></p>
+<p align="center"><i>In loving memory of my father, Ovande Furtado (1925–1983), who believed I could learn anything, and gave me the reason to try.</i></p>
 
 ## For students
 
@@ -15,7 +15,7 @@ A practitioner-focused guide to the principles and applications of motor learnin
 > **Taking a course that uses this book? The full book is free for you on Canvas.**<br>
 > You don't need to buy anything. Log in to Canvas, open your course, and select the book link there. It takes you straight into the complete book, with every chapter.
 
-Instructors who would like to use the book can contact the author at [ovande.furtado@csun.edu](mailto:ovande.furtado@csun.edu).
+Instructors who would like to use the book can email the author through the link on the [book's page](https://drfurtado.github.io/applied-motor-learning/#instructors).
 
 **On this page:** [For students](#for-students) · [Contents](#contents) · [Companion resources](#companion-resources) · [Preface](#preface) · [About the author](#about-the-author) · [How to cite](#how-to-cite)
 
